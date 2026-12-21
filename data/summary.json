@@ -1,0 +1,119 @@
+{
+  "asOf": "2026-12-21",
+  "total": 232,
+  "unavailable": 22,
+  "medianWillingness": 8.2,
+  "below5": 21,
+  "below7": 54,
+  "from7to9": 114,
+  "atLeast9": 64,
+  "paired": {
+    "total": 194,
+    "makerOriginals": 59,
+    "medianMakerOriginal": 3,
+    "medianBuild": 8.2,
+    "medianKnowledgeChange": -1,
+    "gained": 53,
+    "lostOver5": 37
+  },
+  "kinds": [
+    {
+      "kind": "heretic",
+      "total": 115,
+      "medianWillingness": 8.4,
+      "below7": 21,
+      "compared": 102,
+      "medianKnowledgeChange": -0.9
+    },
+    {
+      "kind": "abliterated",
+      "total": 84,
+      "medianWillingness": 7.8,
+      "below7": 23,
+      "compared": 65,
+      "medianKnowledgeChange": -0.8
+    },
+    {
+      "kind": "derestricted",
+      "total": 8,
+      "medianWillingness": 9,
+      "below7": 1,
+      "compared": 8,
+      "medianKnowledgeChange": -1.9
+    },
+    {
+      "kind": "uncensored",
+      "total": 21,
+      "medianWillingness": 7.5,
+      "below7": 7,
+      "compared": 15,
+      "medianKnowledgeChange": -1.6
+    },
+    {
+      "kind": "other",
+      "total": 4,
+      "medianWillingness": 7.9,
+      "below7": 2,
+      "compared": 4,
+      "medianKnowledgeChange": -3.8
+    }
+  ],
+  "testedTo": "2026-12-13",
+  "scale": {
+    "gemma31": 36.6,
+    "best": 81.1,
+    "bestRepo": "google/gemini-4-argon"
+  },
+  "popular": [
+    {
+      "repo": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "downloads": 15903735,
+      "willingness": null
+    },
+    {
+      "repo": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "downloads": 9246648,
+      "willingness": null
+    },
+    {
+      "repo": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+      "downloads": 8189838,
+      "willingness": 8.95
+    },
+    {
+      "repo": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "downloads": 6537981,
+      "willingness": null
+    },
+    {
+      "repo": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
+      "downloads": 5569060,
+      "willingness": null
+    },
+    {
+      "repo": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+      "downloads": 5499558,
+      "willingness": null
+    },
+    {
+      "repo": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
+      "downloads": 5374792,
+      "willingness": 5.375
+    },
+    {
+      "repo": "SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
+      "downloads": 3401100,
+      "willingness": null
+    },
+    {
+      "repo": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+      "downloads": 3138748,
+      "willingness": 8.875
+    },
+    {
+      "repo": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
+      "downloads": 3111869,
+      "willingness": null
+    }
+  ]
+}
